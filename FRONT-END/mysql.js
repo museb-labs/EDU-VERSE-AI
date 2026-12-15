@@ -655,4 +655,18 @@ VALUES
 ('Ali', 'ali@gmail.com', 'Computer Science', 22),
 ('Sara', 'sara@gmail.com', 'Data Science', 20);
 
+SELECT * FROM students;INSERT INTO students
+(name, email, course, age)
+VALUES
+('Ahmed', 'ahmed@gmail.com', 'Information Technology', 21),
+('Ali', 'ali@gmail.com', 'Computer Science', 22),
+('Sara', 'sara@gmail.com', 'Data Science', 20);
+
+SELECT * FROM students;INSERT INTO students
+(name, email, course, age)
+VALUES
+('Ahmed', 'ahmed@gmail.com', 'Information Technology', 21),
+('Ali', 'ali@gmail.com', 'Computer Science', 22),
+('Sara', 'sara@gmail.com', 'Data Science', 20);
+
 SELECT * FROM students;
