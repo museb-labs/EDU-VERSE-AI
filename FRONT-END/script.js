@@ -21,4 +21,4 @@ setInterval(updateTimer, 1000);
 setInterval(updateTimer, 1000);
 setInterval(updateTimer, 1000);
 setInterval(updateTimer, 1000);
-
+setInterval(updateTimer, 1000);setInterval(updateTimer, 1000);setInterval(updateTimer, 1000);
