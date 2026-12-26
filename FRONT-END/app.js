@@ -108,3 +108,6 @@ app.listen(PORT, () => {
 app.listen(PORT, () => {
     console.log(`Express server running at http://localhost:${PORT}`);
 });
+app.listen(PORT, () => {
+    console.log(`Express server running at http://localhost:${PORT}`);
+});
